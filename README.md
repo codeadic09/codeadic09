@@ -5,7 +5,7 @@
 
 
 
-🎓 BTech CSE-ML student | 🐍 Python | 🤖 Building cool stuff<br>🌱 Learning ML algorithms & exploring cybersecurity<br>💻 Working on basics of system securities, application Development<br>🛠️ Tech: Python | Firebase | Backend Things | Security<br>🔍 Interests: Machine Learning | Blue Hat Security <br><br>🧑‍💻All this am currently Working and implementing ;)<br>
+🎓 BTech CSE-ML student | 🐍 Python | 🤖 Building stuffs<br>🌱 Learning ML algorithms & exploring cybersecurity<br>💻 Working on basics of system architecture, application Development<br>🛠️ Tech: Python | Database | Backend Things | Security<br>🔍 Interests: Machine Learning | Agentic AI<br><br>🧑‍💻All this am currently Working and implementing ;)<br>
 
 
 # 🔗 Connect with me:
@@ -23,7 +23,7 @@
 </p>
 
 # 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=radical)
